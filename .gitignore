@@ -1,0 +1,6 @@
+# данные заказчика в репозиторий не кладём
+data/*.csv.gz
+data/*.xlsb
+*.xlsb
+__pycache__/
+.ipynb_checkpoints/
